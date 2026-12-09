@@ -93,7 +93,8 @@ Training runs on a normal CPU; no GPU is needed. The random seed is fixed (42), 
 | 8 | Evaluate: R², RMSE, MAE, NRMSE, within-tolerance accuracy, mean-square deviation (MSD) |
 | 9 | Plot ω_psl vs time with ω_g: Simulink vs ANN for unseen runs |
 | 10 | Use the ANN to screen 20,000 tunings for the lowest predicted fluctuation |
-| 11 | Save the trained model |
+
+
 
 Test runs are removed **before** shuffling and are never used for training, early stopping or fitting the scalers.
 
