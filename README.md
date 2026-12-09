@@ -1,4 +1,4 @@
-# Neural Surrogate for the Transient Frequency Response of a Grid-Forming Converter
+# A Surrogate Model for the Transient Frequency Response of a Grid-Forming Converter
 
 Course project for **CPT_S 570 Machine Learning** (Fall 2026)
 Authors: Shahid Nawaz Khan, Nazifa Islam Ila
