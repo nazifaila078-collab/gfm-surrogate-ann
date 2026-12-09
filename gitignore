@@ -3,10 +3,6 @@ CPFSL_ML_Dataset_Resampled_Corrected/
 data/
 *.csv
 
-# saved model files
-*.pt
-*.joblib
-
 # Python / Jupyter
 __pycache__/
 .ipynb_checkpoints/
