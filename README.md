@@ -3,7 +3,7 @@
 Course project for **CPT_S 570 Machine Learning** (Fall 2026)
 Authors: Shahid Nawaz Khan, Nazifa Islam Ila
 
-This repository contains the code for our paper *"Learning the Transient Frequency Response of Grid-Forming Converters: A Neural Surrogate for Power-Synchronization Loop Tuning."*
+This repository contains the code for our paper *"Learning the Transient Frequency Response of Grid-Forming Converters: A Surrogate Model for Power-Synchronization Loop Tuning."*
 
 ## What the code does
 
